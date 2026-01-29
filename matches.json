@@ -1,0 +1,33 @@
+[
+  {
+    "id": "1",
+    "league": "Premier League",
+    "home_team": "Man City",
+    "away_team": "Arsenal",
+    "home_logo": "https://upload.wikimedia.org/wikipedia/en/e/eb/Manchester_City_FC_badge.svg",
+    "away_logo": "https://upload.wikimedia.org/wikipedia/en/5/53/Arsenal_FC.svg",
+    "match_time": "LIVE",
+    "status": "LIVE",
+    "servers": [
+      {
+        "name": "Server 1 (HD)",
+        "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+      },
+      {
+        "name": "Server 2 (SD)",
+        "url": "https://media.w3.org/2010/05/sintel/trailer.mp4"
+      }
+    ]
+  },
+  {
+    "id": "2",
+    "league": "La Liga",
+    "home_team": "Real Madrid",
+    "away_team": "Barcelona",
+    "home_logo": "https://upload.wikimedia.org/wikipedia/en/thumb/5/56/Real_Madrid_CF.svg/1200px-Real_Madrid_CF.svg.png",
+    "away_logo": "https://upload.wikimedia.org/wikipedia/en/thumb/4/47/FC_Barcelona_%28crest%29.svg/1200px-FC_Barcelona_%28crest%29.svg.png",
+    "match_time": "22:00",
+    "status": "UPCOMING",
+    "servers": []
+  }
+]
